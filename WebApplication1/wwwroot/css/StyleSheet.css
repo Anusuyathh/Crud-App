@@ -1,0 +1,22 @@
+﻿table input {
+    width: 100%;
+    padding: 4px;
+    font-size: 13px;
+}
+
+.action-btn {
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+    .action-btn.edit {
+        color: #0d6efd;
+    }
+
+    .action-btn.save {
+        color: #198754;
+    }
+
+    .action-btn.delete {
+        color: #dc3545;
+    }
